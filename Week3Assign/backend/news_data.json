@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "New Bridge Construction Begins in Chirala",
+    "description": "A new bridge connecting Chirala to nearby villages will ease traffic congestion.",
+    "content": "The district administration has announced the construction of a new bridge in Chirala. The project, worth Rs 50 crores, is expected to be completed within 18 months. This bridge will significantly reduce travel time between Chirala and surrounding villages. Local residents have welcomed this development as it will boost economic activities in the region.",
+    "city": "Chirala",
+    "category": "Infrastructure",
+    "image": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800",
+    "author": "Ravi Kumar",
+    "date": "2024-01-15",
+    "source": "Local News"
+  },
+  {
+    "id": 2,
+    "title": "Vijayawada Tech Hub Attracts Major Investment",
+    "description": "IT companies plan to set up offices in Vijayawada's new tech park.",
+    "content": "Vijayawada is emerging as a major IT destination in Andhra Pradesh. Several multinational companies have shown interest in setting up their offices in the newly developed tech park. The state government is offering attractive incentives to promote IT sector growth. This development is expected to create over 10,000 jobs in the next two years.",
+    "city": "Vijayawada",
+    "category": "Technology",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800",
+    "author": "Priya Sharma",
+    "date": "2024-01-14",
+    "source": "Local News"
+  },
+  {
+    "id": 3,
+    "title": "Ongole Farmers Adopt Modern Irrigation Techniques",
+    "description": "Drip irrigation helps farmers save water and increase crop yield.",
+    "content": "Farmers in Ongole district are increasingly adopting drip irrigation systems. The government's subsidy program has made these systems affordable for small farmers. Early adopters report a 40% reduction in water usage and 25% increase in crop yield. Agricultural experts are conducting training sessions to help more farmers benefit from this technology.",
+    "city": "Ongole",
+    "category": "Agriculture",
+    "image": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800",
+    "author": "Suresh Reddy",
+    "date": "2024-01-13",
+    "source": "Local News"
+  },
+  {
+    "id": 4,
+    "title": "Guntur Chili Festival Draws Record Crowds",
+    "description": "Annual festival celebrates Guntur's famous red chilies.",
+    "content": "The annual Guntur Chili Festival attracted over 50,000 visitors this year. Farmers from across the region showcased different varieties of chilies. The festival featured cooking competitions, cultural programs, and exhibitions. Guntur chilies are famous worldwide for their unique taste and are exported to many countries.",
+    "city": "Guntur",
+    "category": "Culture",
+    "image": "https://images.unsplash.com/photo-1583119022894-919a68a3d0e3?w=800",
+    "author": "Lakshmi Devi",
+    "date": "2024-01-12",
+    "source": "Local News"
+  },
+  {
+    "id": 5,
+    "title": "Hyderabad Metro Extends to New Areas",
+    "description": "New metro line to improve connectivity in Hyderabad suburbs.",
+    "content": "Hyderabad Metro Rail has announced the extension of services to three new areas. The expansion will benefit lakhs of commuters who currently rely on buses and private vehicles. Construction work has already begun and is expected to be completed by next year. The new stations will feature modern amenities and improved accessibility.",
+    "city": "Hyderabad",
+    "category": "Transport",
+    "image": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=800",
+    "author": "Ahmed Khan",
+    "date": "2024-01-11",
+    "source": "Local News"
+  },
+  {
+    "id": 6,
+    "title": "Chirala Handloom Weavers Get Government Support",
+    "description": "New scheme provides financial assistance to traditional weavers.",
+    "content": "The state government has launched a new scheme to support handloom weavers in Chirala. Under this program, weavers will receive subsidies for raw materials and access to modern looms. Marketing support will also be provided to help them sell products online. Chirala is famous for its high-quality handloom sarees that are in demand across India.",
+    "city": "Chirala",
+    "category": "Business",
+    "image": "https://images.unsplash.com/photo-1558171813-4c088753af8f?w=800",
+    "author": "Venkat Rao",
+    "date": "2024-01-10",
+    "source": "Local News"
+  }
+]
